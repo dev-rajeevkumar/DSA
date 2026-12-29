@@ -22,6 +22,7 @@ public:
             }
             c--;
         }
+        reverse(l.begin(),l.end());
         int ans=0;
         c=0;
         for(int i=0;i<n;i++){
